@@ -1,0 +1,53 @@
+{
+  "name": "mithai-wala",
+  "version": "1.0.0",
+  "description": "Indian Sweet Shop Management System - Full Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "seed": "cd backend && npm run seed",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "clean": "rimraf backend/dist frontend/dist backend/node_modules frontend/node_modules node_modules",
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "lint:backend": "cd backend && npm run lint",
+    "lint:frontend": "cd frontend && npm run lint"
+  },
+  "keywords": [
+    "mithai-wala",
+    "indian-sweets",
+    "sweet-shop",
+    "inventory-management",
+    "react",
+    "nodejs",
+    "typescript",
+    "mongodb",
+    "express"
+  ],
+  "author": "Mithai Wala Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/mithai-wala.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/mithai-wala/issues"
+  },
+  "homepage": "https://github.com/your-username/mithai-wala#readme"
+}
